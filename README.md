@@ -1,6 +1,6 @@
-# PRODUCT MANAGEMENT SYSTEM
+# Inventra
 
-A frontend **Product Management System** developed using **React.js** and **Vite**.
+A frontend **E-Commerce Inventory** developed using **React.js** and **Vite**.
 The application allows users to add products, edit existing products, delete products, and manage product details efficiently.
 
 ---
